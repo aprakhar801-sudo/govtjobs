@@ -1,5 +1,155 @@
 [
   {
+    "id": "sbi-cbo-recruitment-2026",
+    "slug": "sbi-cbo-recruitment-2026",
+    "title": "SBI CBO Recruitment 2026-27",
+    "organization": "State Bank of India",
+    "shortOrg": "SBI",
+    "sector": "banking",
+    "subsector": "Public Sector Banking",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 21,
+    "ageMax": 30,
+    "salaryLabel": "₹48,480 - ₹85,920 (Scale-I)",
+    "salaryMin": 48480,
+    "salaryMax": 85920,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-11-28T16:22:18Z",
+    "summary": "State Bank of India (SBI) will soon issue the official notification for Circle Based Officer (CBO) Recruitment 2026-27. Experienced banking professionals with a Bachelor's degree and at least 2 years of officer experience in commercial banks are eligible to apply.",
+    "highlights": [
+      "Expected Posts: Circle Based Officer (Scale-I)",
+      "Educational Requirement: Bachelor's Degree in any discipline",
+      "Experience Required: Minimum 2 years as an officer in a Scheduled Commercial Bank/RRB",
+      "Selection via Online Examination, Screening, and Interview"
+    ],
+    "eligibility": "Candidates must possess a Bachelor's degree in any discipline from a recognized University or any equivalent qualification recognized by the Central Government. A minimum of 2 years of experience as an officer in any Scheduled Commercial Bank or Regional Rural Bank is compulsory. The candidate's age must be between 21 and 30 years. Age relaxations apply for SC/ST (5 years), OBC (3 years), and PwBD categories as per government norms.",
+    "howToApply": "1. Visit the official website at sbi.co.in/web/careers.\n2. Navigate to the Current Openings section and locate 'Recruitment of Circle Based Officers 2026-27'.\n3. Complete the online registration process with your email ID and mobile number.\n4. Upload photograph, signature, bank experience certificates, and other required documents.\n5. Pay the application fee online and submit the completed application form.",
+    "selectionProcess": [
+      "Online Examination",
+      "Screening",
+      "Interview"
+    ],
+    "faqs": [
+      {
+        "question": "When will the SBI CBO 2026-27 notification be released?",
+        "answer": "The notification is expected to be released shortly on the official SBI careers website (sbi.co.in/web/careers)."
+      },
+      {
+        "question": "Is prior banking experience required for SBI CBO?",
+        "answer": "Yes, candidates must have at least 2 years of experience as an officer in a Scheduled Commercial Bank or Regional Rural Bank."
+      },
+      {
+        "question": "What is the age limit for SBI Circle Based Officer?",
+        "answer": "The minimum age is 21 years and the maximum age is 30 years, with upper age relaxation for reserved categories."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Release Date",
+        "date": null
+      },
+      {
+        "label": "Online Application Start",
+        "date": null
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "SBI",
+      "Circle Based Officer",
+      "Graduate Jobs",
+      "SBI CBO 2026"
+    ],
+    "metaDescription": "SBI CBO Recruitment 2026-27 notification expected soon. Check expected vacancies, eligibility, age limit, salary, and selection process details."
+  },
+  {
+    "id": "rrb-group-d-notification-2026",
+    "slug": "rrb-group-d-notification-2026",
+    "title": "RRB Group D Recruitment 2026-27",
+    "organization": "Railway Recruitment Board",
+    "shortOrg": "RRB",
+    "sector": "banking",
+    "subsector": "Regional Rural Banks / Railways",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "10th Pass (Matriculation)",
+      "ITI (NCVT/SCVT)"
+    ],
+    "ageMin": 18,
+    "ageMax": 33,
+    "salaryLabel": "Level 1 of 7th CPC (Rs. 18,000 - Rs. 56,900)",
+    "salaryMin": 18000,
+    "salaryMax": 56900,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.rrbcdg.gov.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-11-28T16:23:05Z",
+    "summary": "Railway Recruitment Board (RRB) is expected to release the official RRB Group D Notification for 2026-27 soon. Candidates who have completed 10th standard or possess an ITI certificate are eligible to apply. Stay tuned for official vacancy details, application start dates, and detailed exam syllabus.",
+    "highlights": [
+      "Open for 10th Pass and ITI certificate holders",
+      "Age limit relaxed for SC/ST/OBC categories as per rules",
+      "Computer Based Test (CBT) followed by Physical Efficiency Test (PET)",
+      "Initial pay scale under Pay Level 1 of 7th Pay Commission"
+    ],
+    "eligibility": "Candidates must have passed 10th standard (Matriculation) from a recognized Board/Institution or hold an National Apprenticeship Certificate (NAC) / ITI granted by NCVT/SCVT. The minimum age limit is 18 years and maximum age limit is 33 years as of the eligibility cutoff date. Age relaxations apply for reserved categories (3 years for OBC, 5 years for SC/ST, and 10 years for PwBD). Candidates must also meet prescribed medical standards for railway posts.",
+    "howToApply": "1. Visit the official regional website of the Railway Recruitment Board (RRB).\n2. Click on the recruitment link for 'RRB Group D (CEN 2026-27)'.\n3. Complete the online registration process with a valid email ID and mobile number.\n4. Log in using your credentials and fill in personal, educational, and communication details.\n5. Upload scanned copies of required documents, photograph, and signature.\n6. Pay the prescribed application fee online and submit your application form.",
+    "selectionProcess": [
+      "Computer Based Test (CBT)",
+      "Physical Efficiency Test (PET)",
+      "Document Verification (DV)",
+      "Medical Examination"
+    ],
+    "faqs": [
+      {
+        "question": "What is the qualification required for RRB Group D 2026?",
+        "answer": "Candidates must have completed 10th pass (Matriculation) or ITI from an NCVT/SCVT recognized institute."
+      },
+      {
+        "question": "What is the age limit for RRB Group D recruitment?",
+        "answer": "The age limit for general category candidates is typically 18 to 33 years, with age relaxations applicable for reserved categories."
+      },
+      {
+        "question": "What is the starting salary for RRB Group D posts?",
+        "answer": "The starting basic pay for RRB Group D posts is Rs. 18,000 per month (Pay Level 1 of 7th CPC) plus admissible allowances like DA, HRA, and TA."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Release Date",
+        "date": "To be announced"
+      },
+      {
+        "label": "Application Start Date",
+        "date": null
+      },
+      {
+        "label": "Application End Date",
+        "date": null
+      }
+    ],
+    "tags": [
+      "RRB Group D",
+      "Railway Recruitment",
+      "10th Pass Jobs",
+      "Govt Jobs 2026",
+      "RRB Jobs"
+    ],
+    "metaDescription": "RRB Group D Notification 2026-27 updates. Check eligibility, age limit, 10th/ITI qualification details, selection process, and official link."
+  },
+  {
     "id": "ibps-so-2027-recruitment-2026",
     "slug": "ibps-so-2027-recruitment-2026",
     "title": "IBPS SO 2027 Recruitment (IT, Law & HR Officers)",
