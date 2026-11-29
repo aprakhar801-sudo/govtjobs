@@ -1,5 +1,76 @@
 [
   {
+    "id": "ibps-so-2027-recruitment",
+    "slug": "ibps-so-2027-recruitment",
+    "title": "IBPS SO Recruitment 2027",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Public Sector Banks",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "B.E./B.Tech (CS/IT/ECE)",
+      "Degree in Law (LLB)",
+      "MBA/PGDM (HR/Personnel Management)"
+    ],
+    "ageMin": 20,
+    "ageMax": 30,
+    "salaryLabel": "Rs. 36,000 - 63,840 (Scale-I)",
+    "salaryMin": 36000,
+    "salaryMax": 63840,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-11-29T09:01:49Z",
+    "summary": "IBPS has released updates for the Specialist Officers (CRP SPL) recruitment drive for IT Officer, Law Officer, HR/Personnel Officer, and other Scale-I posts. Candidates with relevant professional degrees in technology, law, or management can apply for these positions across participating public sector banks.",
+    "highlights": [
+      "Recruitment for IT Officer, Law Officer, HR Officer, and other Specialist Officer posts",
+      "Pay scale: Rs. 36,000 - 63,840 (Scale-I) plus nationalized bank allowances",
+      "Age Limit: 20 to 30 years (age relaxation applicable as per rules)",
+      "Three-tier selection: Online Prelims, Mains (Professional Knowledge), and Interview"
+    ],
+    "eligibility": "Candidates must be between 20 and 30 years of age. Mandatory educational qualifications vary by post: a 4-year Degree in Engineering/Technology (CS/IT/ECE) for IT Officer; a Law Degree (LLB) and enrollment as an advocate for Law Officer; and a 2-year full-time MBA/PGDM/PGDBM in HR/Personnel Management for HR/Personnel Officer. Indian citizenship is required.",
+    "howToApply": "1. Visit the official website www.ibps.in.\n2. Click on the CRP Specialist Officers link on the homepage.\n3. Click on 'Click here for New Registration' and submit your basic details.\n4. Complete the online application form with educational details and post preference.\n5. Upload scanned documents including photo, signature, left thumb impression, and handwritten declaration.\n6. Pay the online application fee and print the submitted form for future reference.",
+    "selectionProcess": [
+      "Preliminary Examination (Online)",
+      "Main Examination (Professional Knowledge)",
+      "Personal Interview"
+    ],
+    "faqs": [
+      {
+        "question": "What is the age limit for IBPS SO recruitment?",
+        "answer": "The age limit for IBPS Specialist Officer Scale-I posts is 20 to 30 years, with category-wise age relaxations applicable for reserved candidates."
+      },
+      {
+        "question": "What is the selection process for IBPS Specialist Officer?",
+        "answer": "Selection consists of an online Preliminary Exam, an online Main Exam focused on Professional Knowledge, and a final Personal Interview."
+      },
+      {
+        "question": "Is there negative marking in the IBPS SO exam?",
+        "answer": "Yes, 0.25 (1/4th) of the marks assigned to a question are deducted for every incorrect answer in both Prelims and Mains."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Update Released",
+        "date": "2026-11-29"
+      }
+    ],
+    "tags": [
+      "IBPS",
+      "Banking Jobs",
+      "Specialist Officer",
+      "IT Officer",
+      "Law Officer",
+      "HR Officer"
+    ],
+    "metaDescription": "IBPS SO 2027 notification updates: Check eligibility, post details for IT, Law & HR Officers, selection process, and application steps at ibps.in."
+  },
+  {
     "id": "sbi-cbo-recruitment-2026",
     "slug": "sbi-cbo-recruitment-2026",
     "title": "SBI CBO Recruitment 2026-27",
