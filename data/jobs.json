@@ -1,5 +1,89 @@
 [
   {
+    "id": "ibps-so-recruitment-2027",
+    "slug": "ibps-so-recruitment-2027",
+    "title": "IBPS SO 2027 Recruitment (IT, Law & HR Officers)",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Public Sector Banks",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "B.E. / B.Tech",
+      "MCA",
+      "LL.B.",
+      "MBA / PGDM"
+    ],
+    "ageMin": 20,
+    "ageMax": 30,
+    "salaryLabel": "Rs. 36,000 - Rs. 63,840 (Scale-I)",
+    "salaryMin": 36000,
+    "salaryMax": 63840,
+    "applicationStart": "2026-12-01",
+    "applicationEnd": "2026-12-21",
+    "examDate": "2027-01-30",
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-11-29T16:30:25Z",
+    "summary": "IBPS has announced updates regarding the Specialist Officer (SO) 2027 recruitment drive for posts including IT Officer, Law Officer, and HR/Personnel Officer. Candidates with relevant professional degrees in Engineering, Computer Applications, Law, or Management can apply online for Scale-I officer posts in participating public sector banks.",
+    "highlights": [
+      "Recruitment for Scale-I IT, Law, and HR/Personnel Officer posts in Public Sector Banks.",
+      "Three-tier selection process comprising Prelims, Mains, and Interview.",
+      "Age limit: 20 to 30 years with standard category relaxations.",
+      "Scale-I pay structure with attractive bank allowances and perks."
+    ],
+    "eligibility": "Candidates applying for IT Officer must possess a 4-year Engineering degree in CS/IT/ECE/EE or MCA/M.Sc; Law Officer requires a recognized Bachelor Degree in Law (LL.B.) and enrollment as an advocate with the Bar Council; HR/Personnel Officer requires a 2-year full-time Post Graduate degree or diploma in Personnel Management, HR, IR, or Labour Law. Applicant age must be between 20 and 30 years with standard relaxations for reserved categories.",
+    "howToApply": "1. Visit the official IBPS portal at www.ibps.in.\n2. Click on 'CRP Specialist Officers' on the homepage.\n3. Click on 'Apply Online for CRP-SPL-XIV' and complete the new registration.\n4. Upload your photograph, signature, left thumb impression, and handwritten declaration.\n5. Fill in personal, educational, and professional details, pay the required application fee online, and submit the final form.",
+    "selectionProcess": [
+      "Online Preliminary Examination",
+      "Online Main Examination",
+      "Personal Interview"
+    ],
+    "faqs": [
+      {
+        "question": "What is the age limit for IBPS SO recruitment?",
+        "answer": "The age limit for general category candidates is 20 to 30 years. Age relaxations apply for OBC (3 years), SC/ST (5 years), and PwD candidates."
+      },
+      {
+        "question": "What qualification is needed for the IBPS IT Officer post?",
+        "answer": "Candidates must have a 4-year B.E./B.Tech degree in Computer Science, IT, ECE, EEE or an MCA / M.Sc degree in IT/Computer Science."
+      },
+      {
+        "question": "Is there a negative marking scheme in the IBPS SO Prelims exam?",
+        "answer": "Yes, a penalty of 0.25 marks is deducted for each incorrect answer in both the Preliminary and Main online examinations."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Announcement",
+        "date": "2026-11-29"
+      },
+      {
+        "label": "Online Application Starts",
+        "date": "2026-12-01"
+      },
+      {
+        "label": "Application End Date",
+        "date": "2026-12-21"
+      },
+      {
+        "label": "Preliminary Examination",
+        "date": "2027-01-30"
+      }
+    ],
+    "tags": [
+      "IBPS",
+      "Banking Jobs",
+      "IBPS SO 2027",
+      "IT Officer",
+      "Law Officer",
+      "HR Officer"
+    ],
+    "metaDescription": "IBPS SO 2027 notification updates for IT Officer, Law Officer, and HR Officer posts. Check eligibility, age limit, salary, and application details."
+  },
+  {
     "id": "ibps-so-2027-recruitment",
     "slug": "ibps-so-2027-recruitment",
     "title": "IBPS SO Recruitment 2027",
