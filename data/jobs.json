@@ -1,5 +1,78 @@
 [
   {
+    "id": "ibps-rrb-2026-recruitment",
+    "slug": "ibps-rrb-2026-recruitment",
+    "title": "IBPS RRB 2026 Recruitment",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Regional Rural Banks",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 18,
+    "ageMax": 30,
+    "salaryLabel": "As per Banking Norms",
+    "salaryMin": 19900,
+    "salaryMax": 63840,
+    "applicationStart": "2026-12-01",
+    "applicationEnd": "2026-12-21",
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-11-30T20:41:23Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) will commence the online registration for IBPS RRB 2026 tomorrow. The recruitment drive invites applications for Group A Officers (Scale I, II, III) and Group B Office Assistants (Multipurpose) across participating Regional Rural Banks.",
+    "highlights": [
+      "Online registration begins on December 1, 2026",
+      "Recruitment open for Officers Scale I, II, III and Office Assistants (Clerk)",
+      "Graduates in any discipline are eligible to apply",
+      "Selection via Prelims, Mains, and Interview (for Officer posts)"
+    ],
+    "eligibility": "Candidates must possess a Bachelor's degree in any discipline from a recognized university. Proficiency in the local language of the participating Regional Rural Bank is desirable. The minimum age requirement is 18 years, while the upper age limit is generally 28 years for Office Assistants and 30 years for Officer Scale-I (with relaxations for reserved categories as per rules).",
+    "howToApply": "1. Visit the official IBPS portal at www.ibps.in.\n2. Click on the 'CRP RRBs' section on the homepage.\n3. Select the registration link for Officer Scale I/II/III or Office Assistant.\n4. Complete basic registration by entering personal details and uploading required documents.\n5. Pay the application fee through online mode and submit your application.",
+    "selectionProcess": [
+      "Preliminary Examination",
+      "Main Examination",
+      "Personal Interview (Officer Cadre Only)"
+    ],
+    "faqs": [
+      {
+        "question": "When does the registration for IBPS RRB 2026 start?",
+        "answer": "Online registration for IBPS RRB 2026 begins on December 1, 2026 via the official portal ibps.in."
+      },
+      {
+        "question": "What is the minimum educational qualification required?",
+        "answer": "A Bachelor's degree in any stream from a recognized university is required for both Officer and Office Assistant posts."
+      },
+      {
+        "question": "Is there an interview for Office Assistant posts?",
+        "answer": "No, selection for Office Assistant (Multipurpose) is based solely on the Preliminary and Main examinations."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Online Registration Start",
+        "date": "2026-12-01"
+      },
+      {
+        "label": "Online Registration End",
+        "date": "2026-12-21"
+      }
+    ],
+    "tags": [
+      "Banking",
+      "IBPS",
+      "IBPS RRB",
+      "Graduate Jobs",
+      "Office Assistant",
+      "Officer Scale I"
+    ],
+    "metaDescription": "IBPS RRB 2026 notification out. Online registration starts tomorrow for Officer & Clerk posts across Regional Rural Banks. Apply at ibps.in."
+  },
+  {
     "id": "ibps-so-2027-notification",
     "slug": "ibps-so-2027-notification",
     "title": "IBPS SO 2027 Recruitment",
