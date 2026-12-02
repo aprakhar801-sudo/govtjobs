@@ -1,5 +1,84 @@
 [
   {
+    "id": "punjab-and-sind-bank-so-recruitment-2026",
+    "slug": "punjab-and-sind-bank-so-recruitment-2026",
+    "title": "Punjab & Sind Bank SO Recruitment 2026",
+    "organization": "Punjab & Sind Bank",
+    "shortOrg": "PSB",
+    "sector": "banking",
+    "subsector": "Public Sector Bank",
+    "state": null,
+    "totalVacancies": 171,
+    "qualifications": [
+      "B.E. / B.Tech (IT/CS)",
+      "CA / CMA",
+      "MBA (Finance)",
+      "Degree in Law (LLB)"
+    ],
+    "ageMin": 20,
+    "ageMax": 35,
+    "salaryLabel": "Rs. 48,170 - Rs. 89,890 (Scale I to Scale III)",
+    "salaryMin": 48170,
+    "salaryMax": 89890,
+    "applicationStart": "2026-12-02",
+    "applicationEnd": "2026-12-22",
+    "examDate": null,
+    "officialUrl": "https://punjabandsindbank.co.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-02T04:55:14Z",
+    "summary": "Punjab and Sind Bank has announced 171 Specialist Officer (SO) vacancies across various disciplines including IT, Law, Risk, and Finance. Candidates holding relevant degree/professional qualifications are invited to apply online. Selection will be conducted through written examination/shortlisting and personal interviews.",
+    "highlights": [
+      "171 Specialist Officer vacancies across multiple scales and disciplines",
+      "Opportunities for IT Engineers, CAs, Law Graduates, and Management Professionals",
+      "Competitive pay scales as per Public Sector Bank norms",
+      "Online application window active in December 2026"
+    ],
+    "eligibility": "Candidates applying for Punjab and Sind Bank SO Recruitment 2026 must hold a Graduation or Post-Graduation degree in relevant streams such as B.E/B.Tech (IT/CS), CA, CMA, MBA (Finance), or LLB from a recognized university. The minimum age limit is 20 years, while the upper age limit ranges up to 35 years depending on the post and scale. Age relaxation is applicable for SC/ST/OBC/PwBD candidates per Government guidelines.",
+    "howToApply": "1. Visit the official website of Punjab & Sind Bank at punjabandsindbank.co.in.\n2. Navigate to the 'Recruitment' section and click on the SO Recruitment 2026 link.\n3. Register online using basic contact details to generate login credentials.\n4. Complete the application form with personal, educational, and experience details.\n5. Upload scanned photos, signatures, and relevant certificates, pay the application fee, and submit.",
+    "selectionProcess": [
+      "Online Written Examination / Shortlisting",
+      "Personal Interview",
+      "Document Verification & Medical Fitness Test"
+    ],
+    "faqs": [
+      {
+        "question": "How many vacancies are available in Punjab and Sind Bank SO recruitment 2026?",
+        "answer": "There are a total of 171 Specialist Officer (SO) vacancies available across different scales."
+      },
+      {
+        "question": "What is the eligibility criteria for PSB Specialist Officer?",
+        "answer": "Candidates need a relevant degree like B.E/B.Tech, MBA Finance, CA, or LLB depending on the specific SO post applied for."
+      },
+      {
+        "question": "What is the selection process for PSB SO 2026?",
+        "answer": "Selection will be based on an Online Written Exam/Shortlisting followed by a Personal Interview and Document Verification."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Released",
+        "date": "2026-12-02"
+      },
+      {
+        "label": "Online Application Start",
+        "date": "2026-12-02"
+      },
+      {
+        "label": "Application Deadline",
+        "date": "2026-12-22"
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "Punjab & Sind Bank",
+      "Specialist Officer",
+      "Bank SO Recruitment",
+      "IBPS"
+    ],
+    "metaDescription": "Punjab & Sind Bank SO Recruitment 2026: Apply online for 171 Specialist Officer vacancies. Check eligibility, age limit, salary, and application deadline."
+  },
+  {
     "id": "ibps-rrb-2026-recruitment",
     "slug": "ibps-rrb-2026-recruitment",
     "title": "IBPS RRB 2026 Recruitment",
