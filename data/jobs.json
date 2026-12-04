@@ -1,5 +1,73 @@
 [
   {
+    "id": "ibps-po-interview-admit-card-2026",
+    "slug": "ibps-po-interview-admit-card-2026",
+    "title": "IBPS PO Interview Admit Card 2026",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": null,
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 20,
+    "ageMax": 30,
+    "salaryLabel": "Rs. 52,000 - Rs. 55,000 per month",
+    "salaryMin": 52000,
+    "salaryMax": 55000,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-04T02:14:53Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) has officially released the interview call letter for the Probationary Officer / Management Trainee (PO/MT) recruitment. Candidates who qualified in the Mains examination can download their admit card from the official website ibps.in.",
+    "highlights": [
+      "IBPS PO Interview Call Letter released online at ibps.in",
+      "Final selection stage for Probationary Officer / Management Trainee posts",
+      "Download call letter using Registration Number and Password/DOB",
+      "Mandatory document verification at interview centers"
+    ],
+    "eligibility": "Candidates must hold a Bachelor's Degree in any discipline from a recognized University or equivalent qualification recognized by the Central Government. Age limit is 20 to 30 years with standard category relaxation. Only candidates who qualified the IBPS PO Mains Examination are eligible to attend the interview round.",
+    "howToApply": "1. Visit the official IBPS portal at www.ibps.in.\n2. Click on the link 'Click here to Download Interview Call Letter for CRP-PO/MT'.\n3. Enter your Registration Number / Roll Number and Password / Date of Birth.\n4. Complete the Captcha verification and click on 'Login'.\n5. Download and print multiple copies of your interview admit card.",
+    "selectionProcess": [
+      "Preliminary Examination",
+      "Main Examination",
+      "Personal Interview & Document Verification"
+    ],
+    "faqs": [
+      {
+        "question": "How can I download the IBPS PO Interview Admit Card 2026?",
+        "answer": "Visit www.ibps.in, locate the IBPS PO Interview Call Letter link, and log in with your Registration Number and Password or Date of Birth."
+      },
+      {
+        "question": "What documents are required at the IBPS PO Interview venue?",
+        "answer": "Candidates must bring the printed Interview Call Letter, online application form printout, original photo ID proof, birth proof, educational degree certificates, and caste/category certificates if applicable."
+      },
+      {
+        "question": "What is the final selection weightage for IBPS PO?",
+        "answer": "The final merit list is prepared combining marks obtained in the Mains Exam and Personal Interview in a ratio of 80:20 respectively."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Interview Admit Card Released",
+        "date": "2026-12-04"
+      }
+    ],
+    "tags": [
+      "IBPS",
+      "IBPS PO",
+      "Bank Jobs",
+      "Admit Card",
+      "Graduate Jobs"
+    ],
+    "metaDescription": "IBPS PO Interview Admit Card 2026 is out at ibps.in. Download your call letter for the interview stage. Check direct link, steps to download, and key details."
+  },
+  {
     "id": "punjab-and-sind-bank-so-recruitment-2026",
     "slug": "punjab-and-sind-bank-so-recruitment-2026",
     "title": "Punjab & Sind Bank SO Recruitment 2026",
