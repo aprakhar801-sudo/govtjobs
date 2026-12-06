@@ -1,5 +1,157 @@
 [
   {
+    "id": "up-police-si-recruitment-2026",
+    "slug": "up-police-si-recruitment-2026",
+    "title": "UP Police SI Recruitment 2026",
+    "organization": "Uttar Pradesh Police Recruitment and Promotion Board",
+    "shortOrg": "UPPRPB",
+    "sector": "state-govt",
+    "subsector": "Police Department",
+    "state": "Uttar Pradesh",
+    "totalVacancies": 1668,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 21,
+    "ageMax": 28,
+    "salaryLabel": "₹35,400 - ₹1,12,400 (Level 6)",
+    "salaryMin": 35400,
+    "salaryMax": 112400,
+    "applicationStart": "2026-12-06",
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://uppbpb.gov.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-06T09:06:56Z",
+    "summary": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) has announced the recruitment for 1,668 Sub Inspector (SI) and Platoon Commander posts. Eligible male and female candidates with a Bachelor's degree can submit their online applications on the official website.",
+    "highlights": [
+      "1,668 total vacancies for Sub Inspector (SI) and Platoon Commander posts",
+      "Pay Matrix: Level 6 (₹35,400 - ₹1,12,400)",
+      "Requires a Bachelor's degree in any discipline",
+      "Age limit is 21 to 28 years with relaxation for reserved categories"
+    ],
+    "eligibility": "Candidates must hold a Bachelor's Degree in any discipline from a recognized university or equivalent institution. For physical standard requirements, male candidates must have a minimum height of 168 cm (160 cm for ST) and female candidates must meet height (152 cm General/OBC/SC, 147 cm ST) and weight criteria. Age limit is 21 to 28 years with applicable upper age relaxation for SC/ST/OBC candidates of Uttar Pradesh.",
+    "howToApply": "1. Visit the official UPPRPB website at uppbpb.gov.in.\n2. Click on the recruitment link for UP Police SI & Platoon Commander 2026.\n3. Register using your basic personal details, email ID, and mobile number.\n4. Fill out the application form carefully with academic and personal details.\n5. Upload required documents, signature, and photograph, pay the fee, and submit the form.",
+    "selectionProcess": [
+      "Written Examination (Computer Based / Offline)",
+      "Physical Standard Test (PST) & Document Verification",
+      "Physical Efficiency Test (PET)",
+      "Medical Examination"
+    ],
+    "faqs": [
+      {
+        "question": "How many vacancies are available in UP Police SI Recruitment 2026?",
+        "answer": "There are 1,668 total vacancies available for Sub Inspector (SI) and Platoon Commander posts."
+      },
+      {
+        "question": "What is the educational qualification for UP Police SI 2026?",
+        "answer": "Candidates must have completed a Graduation degree in any discipline from a recognized university."
+      },
+      {
+        "question": "What is the age limit for UP Police SI?",
+        "answer": "The age limit for general candidates is between 21 and 28 years. Relaxations apply for reserved category candidates of Uttar Pradesh."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Released",
+        "date": "2026-12-06"
+      },
+      {
+        "label": "Application Start",
+        "date": "2026-12-06"
+      }
+    ],
+    "tags": [
+      "UP Police",
+      "Sub Inspector",
+      "UPPRPB",
+      "State Govt Jobs",
+      "Graduate Jobs"
+    ],
+    "metaDescription": "UP Police SI Recruitment 2026 announced for 1,668 Sub Inspector & Platoon Commander posts. Apply online at uppbpb.gov.in for Level-6 police jobs."
+  },
+  {
+    "id": "ibps-so-2027-it-law-hr-officer",
+    "slug": "ibps-so-2027-it-law-hr-officer",
+    "title": "IBPS SO 2027 Notification (IT, Law & HR Officer)",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Public Sector Banks",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "B.E./B.Tech (CS/IT/ECE)",
+      "LLB",
+      "MBA/PGDM (HR)"
+    ],
+    "ageMin": 20,
+    "ageMax": 30,
+    "salaryLabel": "Rs. 48,480 - Rs. 85,920 (Scale I)",
+    "salaryMin": 48480,
+    "salaryMax": 85920,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-06T09:07:44Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) will invite online applications for Specialist Officer (CRP SPL-XVI) Scale-I recruitment, including IT Officer, Law Officer, and HR/Personnel Officer posts. Candidates holding relevant professional degrees in Engineering, Law, or HR Management can apply for public sector bank positions.",
+    "highlights": [
+      "Specialist Officer Scale-I posts across participating Public Sector Banks",
+      "Positions include IT Officer, Law Officer, and HR/Personnel Officer",
+      "Age limit: 20 to 30 years with standard category relaxations",
+      "Three-tier selection: Online Prelims, Mains (Professional Knowledge), and Interview"
+    ],
+    "eligibility": "Candidates must meet the specific educational requirement as of the cut-off date: B.E./B.Tech/M.Sc in CS/IT/ECE for IT Officer Scale-I; LLB degree enrolled as an advocate with Bar Council for Law Officer Scale-I; or Graduate with 2-year full-time PG Degree/Diploma in Personnel Management/IR/HR/Social Work for HR Officer. Age must be between 20 and 30 years.",
+    "howToApply": "1. Visit the official IBPS website at www.ibps.in.\n2. Click on the CRP Specialist Officers link on the homepage.\n3. Complete the New Registration by entering basic details.\n4. Fill out the application form with professional qualification details.\n5. Upload documents including photograph, signature, and left thumb impression, then pay the fee and submit.",
+    "selectionProcess": [
+      "Online Preliminary Examination",
+      "Online Main Examination (Professional Knowledge Test)",
+      "Personal Interview"
+    ],
+    "faqs": [
+      {
+        "question": "What is the age limit for IBPS SO Scale I recruitment?",
+        "answer": "The minimum age is 20 years and maximum age is 30 years. Age relaxations apply for SC/ST, OBC, and PwBD candidates as per government rules."
+      },
+      {
+        "question": "What is the educational qualification required for IT Officer Scale-I?",
+        "answer": "Candidates must have a 4-year Engineering/Technology degree in Computer Science, IT, Computer Applications, Electronics, or equivalent."
+      },
+      {
+        "question": "Is there negative marking in IBPS SO Prelims?",
+        "answer": "Yes, 0.25 marks are deducted for every wrong answer marked in both the Preliminary and Main examinations."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Announcement",
+        "date": "2026-12-06"
+      },
+      {
+        "label": "Online Application Start",
+        "date": null
+      },
+      {
+        "label": "Application Deadline",
+        "date": null
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "IBPS",
+      "Specialist Officer",
+      "IT Officer",
+      "Law Officer",
+      "HR Officer"
+    ],
+    "metaDescription": "IBPS SO 2027 notification updates for IT, Law, and HR Officer posts. Check eligibility, age limit, selection process, and application details at ibps.in."
+  },
+  {
     "id": "jk-bank-apprentice-recruitment-2026",
     "slug": "jk-bank-apprentice-recruitment-2026",
     "title": "JK Bank Apprentice Recruitment 2026",
