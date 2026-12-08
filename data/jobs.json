@@ -1,5 +1,78 @@
 [
   {
+    "id": "ibps-rrb-officer-office-assistant-2026",
+    "slug": "ibps-rrb-officer-office-assistant-2026",
+    "title": "IBPS RRB Recruitment 2026 (13,745 Officer & Office Assistant Posts)",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Regional Rural Banks",
+    "state": null,
+    "totalVacancies": 13745,
+    "qualifications": [
+      "Bachelor's Degree (Any Stream)"
+    ],
+    "ageMin": 18,
+    "ageMax": 40,
+    "salaryLabel": "Rs. 19,900 - Rs. 63,840 per month",
+    "salaryMin": 19900,
+    "salaryMax": 63840,
+    "applicationStart": "2026-11-15",
+    "applicationEnd": "2026-12-08",
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "https://www.ibps.in",
+    "status": "active",
+    "lastUpdated": "2026-12-08T12:37:33Z",
+    "summary": "IBPS is conducting CRP RRB XV recruitment for 13,745 posts including Group 'A' Officers (Scale I, II, III) and Group 'B' Office Assistants (Multipurpose) in Regional Rural Banks across India. Candidates with a Bachelor's degree can apply online before the deadline today.",
+    "highlights": [
+      "Total 13,745 vacancies across multiple Regional Rural Banks",
+      "Posts available: Office Assistant, Officer Scale I, II, and III",
+      "Educational Qualification: Graduation in any discipline from a recognized University",
+      "Last Date to Apply: 8th December 2026"
+    ],
+    "eligibility": "Candidates must possess a Bachelor's Degree in any discipline from a recognized University or equivalent. For Officer Scale-II and III, candidate must also have relevant work experience in banking or financial sectors. Age criteria varies by post: Office Assistant (18-28 years), Officer Scale-I (18-30 years), Officer Scale-II (21-32 years), and Officer Scale-III (21-40 years). Standard age relaxations apply for SC/ST/OBC/PwD/Ex-Servicemen as per government orders.",
+    "howToApply": "1. Go to the official website of IBPS at https://www.ibps.in.\n2. Click on 'CRP RRBs' link on the homepage.\n3. Click on 'New Registration' and enter basic details to generate Registration ID and Password.\n4. Complete the online application form and upload scanned documents (photograph, signature, thumb impression, handwritten declaration).\n5. Pay the online application fee and submit the final form before taking a printout.",
+    "selectionProcess": [
+      "Preliminary Examination",
+      "Main Examination / Single Level Exam",
+      "Interview (Only for Officer Scale I, II & III)"
+    ],
+    "faqs": [
+      {
+        "question": "What is the last date to apply for IBPS RRB Recruitment 2026?",
+        "answer": "The online application window closes today, 8th December 2026."
+      },
+      {
+        "question": "How many total vacancies are announced in IBPS RRB 2026?",
+        "answer": "A total of 13,745 vacancies have been announced for Officers (Scale I, II, III) and Office Assistants."
+      },
+      {
+        "question": "Is there an interview for IBPS RRB Office Assistant post?",
+        "answer": "No, there is no interview round for the Office Assistant (Multipurpose) post. Selection is based purely on Marks in the Main Exam."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Online Application Start",
+        "date": "2026-11-15"
+      },
+      {
+        "label": "Application Deadline",
+        "date": "2026-12-08"
+      }
+    ],
+    "tags": [
+      "Banking",
+      "IBPS",
+      "IBPS RRB",
+      "Graduate Jobs",
+      "Officer Posts",
+      "Office Assistant"
+    ],
+    "metaDescription": "IBPS RRB Recruitment 2026: Apply online for 13,745 Officer & Office Assistant vacancies. Today is the last date to register. Graduates eligible."
+  },
+  {
     "id": "sbi-clerk-prelims-result-mains-admit-card-2026",
     "slug": "sbi-clerk-prelims-result-mains-admit-card-2026",
     "title": "SBI Clerk Junior Associate Prelims Result & Mains Admit Card 2026",
