@@ -1,5 +1,79 @@
 [
   {
+    "id": "rrb-group-d-notification-2026-27",
+    "slug": "rrb-group-d-notification-2026-27",
+    "title": "RRB Group D Recruitment 2026-27",
+    "organization": "Railway Recruitment Board",
+    "shortOrg": "RRB",
+    "sector": "banking",
+    "subsector": "Regional Rural Banks / Railway Recruitment Board",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "10th Pass",
+      "ITI"
+    ],
+    "ageMin": 18,
+    "ageMax": 33,
+    "salaryLabel": "Rs. 18,000 - Rs. 56,900 (Pay Level-1)",
+    "salaryMin": 18000,
+    "salaryMax": 56900,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-12T06:45:24Z",
+    "summary": "The Railway Recruitment Board (RRB) in coordination with recruitment authorities is expected to announce the Group D (Level-1) Recruitment for 2026-27. Candidates who have completed 10th class or possess an ITI diploma from a recognized board can apply once the official notification is released.",
+    "highlights": [
+      "Eligibility: 10th Pass or ITI certificate from NCVT/SCVT.",
+      "Age Limit: 18 to 33 years with standard age relaxations for reserved categories.",
+      "Pay Scale: Level-1 of 7th CPC Pay Matrix (Starting basic pay ₹18,000/month).",
+      "Selection Process: Computer-Based Test (CBT), Physical Efficiency Test (PET), Document Verification."
+    ],
+    "eligibility": "Candidates must have passed 10th standard (Matriculation) from a recognized Board or hold a National Apprenticeship Certificate (NAC) / ITI granted by NCVT or SCVT. Applicants must be between 18 and 33 years of age. Upper age relaxation is applicable for SC/ST (5 years), OBC (3 years), and PwBD candidates as per Government of India guidelines.",
+    "howToApply": "1. Visit the official portal when the application link is active.\n2. Click on the 'New Registration' link for Group D Recruitment 2026-27.\n3. Complete the registration form with personal details, mobile number, and email ID.\n4. Upload required documents including photo, signature, and educational marksheets.\n5. Pay the prescribed application fee and submit the online application form.",
+    "selectionProcess": [
+      "Computer Based Test (CBT)",
+      "Physical Efficiency Test (PET)",
+      "Document Verification",
+      "Medical Examination"
+    ],
+    "faqs": [
+      {
+        "question": "What is the educational qualification for RRB Group D posts?",
+        "answer": "Applicants must have passed 10th standard or possess an ITI certificate from NCVT/SCVT."
+      },
+      {
+        "question": "What is the age limit for RRB Group D recruitment?",
+        "answer": "The general age limit is 18 to 33 years, with upper age relaxation for SC/ST/OBC/PwBD candidates."
+      },
+      {
+        "question": "What is the starting salary for RRB Group D Level-1 posts?",
+        "answer": "The starting basic pay is ₹18,000 per month under Pay Level 1 of the 7th Pay Commission, along with applicable allowances."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Release Date",
+        "date": null
+      },
+      {
+        "label": "Application Start Date",
+        "date": null
+      }
+    ],
+    "tags": [
+      "RRB",
+      "Group D",
+      "10th Pass Jobs",
+      "IBPS",
+      "Government Jobs 2026"
+    ],
+    "metaDescription": "RRB Group D Recruitment 2026-27 notification updates. Check 10th pass eligibility, age limit, salary, selection process, and application details."
+  },
+  {
     "id": "cgssb-forest-guard-recruitment-2026",
     "slug": "cgssb-forest-guard-recruitment-2026",
     "title": "CGSSB Forest Guard Recruitment 2026",
