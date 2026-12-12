@@ -1,5 +1,80 @@
 [
   {
+    "id": "boi-so-exam-2026",
+    "slug": "boi-so-exam-2026",
+    "title": "BOI Specialist Officer Recruitment 2026",
+    "organization": "Bank of India",
+    "shortOrg": "BOI",
+    "sector": "banking",
+    "subsector": "Public Sector Bank",
+    "state": null,
+    "totalVacancies": 205,
+    "qualifications": [
+      "B.E. / B.Tech",
+      "MBA / PGDM",
+      "CA / ICWA",
+      "Post Graduate in relevant stream"
+    ],
+    "ageMin": 21,
+    "ageMax": 38,
+    "salaryLabel": "As per Officer Pay Scale (Scale I / II / III)",
+    "salaryMin": 36000,
+    "salaryMax": 78230,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.bankofindia.co.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-12T23:19:42Z",
+    "summary": "Bank of India has released the official exam schedule and details for the recruitment of 205 Specialist Officer (SO) posts. Candidates seeking specialized careers in IT, Finance, Risk, and Credit within the banking sector can view the exam pattern and schedule.",
+    "highlights": [
+      "205 Specialist Officer vacancies across multiple streams",
+      "Exam schedule and pattern officially released",
+      "Selection involves Online Written Test followed by Personal Interview",
+      "Attractive pay scale with standard public sector bank allowances"
+    ],
+    "eligibility": "Candidates must hold a relevant Degree (B.E./B.Tech in CS/IT, CA/ICWA, MBA in Finance/Marketing, or equivalent) from a recognized University/Institute. Work experience may be required depending on the scale applied for (Scale I, II, or III). Age limits generally range from 21 to 38 years, with age relaxation applicable for reserved categories.",
+    "howToApply": "1. Visit the official Bank of India website at www.bankofindia.co.in.\n2. Go to the 'Careers' section and click on 'Recruitment of Specialist Officers 2026'.\n3. Click on the Online Application link to register.\n4. Fill in the required personal, educational, and professional details.\n5. Upload scanned photographs, signature, and necessary certificates.\n6. Pay the prescribed application fee online and submit the application form.",
+    "selectionProcess": [
+      "Online Written Examination",
+      "Personal Interview",
+      "Document Verification & Medical Examination"
+    ],
+    "faqs": [
+      {
+        "question": "How many vacancies are available in BOI SO Recruitment 2026?",
+        "answer": "A total of 205 vacancies have been announced for Specialist Officers in Bank of India."
+      },
+      {
+        "question": "What is the selection process for BOI Specialist Officer?",
+        "answer": "Selection is based on an Online Written Examination followed by an Interview and Document Verification."
+      },
+      {
+        "question": "Where can I check the BOI SO Exam Pattern and Schedule?",
+        "answer": "The exam schedule and detailed syllabus can be checked on the official Bank of India career portal."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Announcement",
+        "date": "2026-12-12"
+      },
+      {
+        "label": "Exam Date",
+        "date": null
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "BOI",
+      "Specialist Officer",
+      "IBPS",
+      "Bank of India"
+    ],
+    "metaDescription": "BOI SO Exam Date 2026 released for 205 Specialist Officer posts. Check Bank of India exam pattern, schedule, eligibility, and selection details."
+  },
+  {
     "id": "tifr-hyderabad-clerk-recruitment-2026",
     "slug": "tifr-hyderabad-clerk-recruitment-2026",
     "title": "TIFR Hyderabad Clerk Recruitment 2026",
