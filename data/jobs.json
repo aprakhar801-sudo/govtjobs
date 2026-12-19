@@ -1,5 +1,81 @@
 [
   {
+    "id": "bom-generalist-officer-recruitment-2026",
+    "slug": "bom-generalist-officer-recruitment-2026",
+    "title": "BOM Generalist Officer Recruitment 2026",
+    "organization": "Bank of Maharashtra",
+    "shortOrg": "BOM",
+    "sector": "banking",
+    "subsector": "Public Sector Bank",
+    "state": null,
+    "totalVacancies": 500,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 25,
+    "ageMax": 35,
+    "salaryLabel": "₹48,170 - ₹89,890 per month",
+    "salaryMin": 48170,
+    "salaryMax": 89890,
+    "applicationStart": "2026-12-19",
+    "applicationEnd": "2027-01-09",
+    "examDate": null,
+    "officialUrl": "https://bankofmaharashtra.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-19T06:37:59Z",
+    "summary": "Bank of Maharashtra (BOM) has released a recruitment notification for 500 Generalist Officer positions for 2026. Candidates with a Bachelor's degree and required banking experience can submit their applications online.",
+    "highlights": [
+      "500 Generalist Officer vacancies announced",
+      "Pay scale ranging from ₹48,170 to ₹89,890 per month plus allowances",
+      "Selection through Online Written Examination and Personal Interview",
+      "Online registration open starting December 2026"
+    ],
+    "eligibility": "Candidates must possess a Bachelor's degree in any discipline from a recognized university with a minimum of 60% marks (55% for SC/ST/OBC/PwBD candidates). Post-qualification work experience as an officer in a Scheduled Commercial Bank is required. The applicant's age must be between 25 and 35 years, with upper age relaxations applicable for reserved categories.",
+    "howToApply": "1. Go to the official Bank of Maharashtra portal (bankofmaharashtra.in) and navigate to Careers.\n2. Click on 'Recruitment of Generalist Officers 2026'.\n3. Complete the online registration by providing essential contact details.\n4. Log in and fill out the detailed application form with educational and professional details.\n5. Upload scanned signature, photograph, and required certificates.\n6. Pay the online application fee and submit the application form.",
+    "selectionProcess": [
+      "Online Written Exam",
+      "Personal Interview",
+      "Document Verification"
+    ],
+    "faqs": [
+      {
+        "question": "How many vacancies are available in BOM Recruitment 2026?",
+        "answer": "Bank of Maharashtra has released a total of 500 vacancies for Generalist Officers."
+      },
+      {
+        "question": "What is the educational qualification for BOM Generalist Officer?",
+        "answer": "Candidates must hold a Bachelor's degree in any discipline with at least 60% marks (55% for SC/ST/OBC/PwBD)."
+      },
+      {
+        "question": "What is the age limit for applying?",
+        "answer": "The minimum age is 25 years and the maximum age is 35 years, with relaxation for reserved categories."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Released",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Application Start Date",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "Application End Date",
+        "date": "2027-01-09"
+      }
+    ],
+    "tags": [
+      "Banking",
+      "BOM",
+      "IBPS",
+      "Generalist Officer",
+      "Graduate Jobs"
+    ],
+    "metaDescription": "BOM Recruitment 2026: Apply online for 500 Generalist Officer posts at Bank of Maharashtra. Check eligibility, salary, exam pattern, and deadline details."
+  },
+  {
     "id": "bom-generalist-officers-recruitment-2026",
     "slug": "bom-generalist-officers-recruitment-2026",
     "title": "BOM Generalist Officer Recruitment 2026",
