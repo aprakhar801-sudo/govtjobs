@@ -1,5 +1,80 @@
 [
   {
+    "id": "sidbi-grade-a-notification-2026",
+    "slug": "sidbi-grade-a-notification-2026",
+    "title": "SIDBI Grade A Officer Recruitment 2026",
+    "organization": "Small Industries Development Bank of India",
+    "shortOrg": "SIDBI",
+    "sector": "banking",
+    "subsector": "Financial Institutions",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)",
+      "Post Graduate",
+      "B.E./B.Tech",
+      "CA/CS/ICWA"
+    ],
+    "ageMin": 21,
+    "ageMax": 28,
+    "salaryLabel": "Rs. 1,00,000/- per month (approx.)",
+    "salaryMin": 44500,
+    "salaryMax": 100000,
+    "applicationStart": "2026-11-20",
+    "applicationEnd": "2026-12-11",
+    "examDate": null,
+    "officialUrl": "https://www.sidbi.in",
+    "notificationUrl": "",
+    "status": "expired",
+    "lastUpdated": "2026-12-21T22:00:54Z",
+    "summary": "Small Industries Development Bank of India (SIDBI) has released the notification for the recruitment of Assistant Manager (Grade A) in General Stream. Eligible candidates with a Bachelor's or Master's degree can apply online before the application deadline.",
+    "highlights": [
+      "Recruitment for Assistant Manager (Grade A) post",
+      "Attractive monthly pay package with bank perks",
+      "Online application window closes on 11 December",
+      "Selection based on written test and personal interview"
+    ],
+    "eligibility": "Candidates must possess a Bachelor's degree or Master's degree in any discipline from a recognized university or professional qualifications like CA, CS, ICWA, or B.E./B.Tech. The age limit is between 21 to 28 years, with age relaxation applicable for SC/ST/OBC/PwBD candidates as per Government of India guidelines.",
+    "howToApply": "1. Visit the official SIDBI portal at sidbi.in.\n2. Navigate to the Careers section and click on SIDBI Grade A Recruitment 2026.\n3. Complete the online registration form with basic details.\n4. Upload scanned photo, signature, and educational documents.\n5. Pay the required application fee and submit the final form.",
+    "selectionProcess": [
+      "Phase I: Online Written Examination",
+      "Phase II: Group Discussion & Interview",
+      "Document Verification & Medical Examination"
+    ],
+    "faqs": [
+      {
+        "question": "What is the educational qualification for SIDBI Grade A?",
+        "answer": "Candidates must have a Graduation or Post-Graduation degree in any stream or professional degrees like B.E./B.Tech/CA/CS from a recognized university."
+      },
+      {
+        "question": "What is the upper age limit for SIDBI Grade A Officer?",
+        "answer": "The upper age limit is generally 28 years, with age relaxations provided for reserved categories."
+      },
+      {
+        "question": "What is the salary of a SIDBI Grade A Assistant Manager?",
+        "answer": "The starting gross salary for a SIDBI Grade A Officer is approximately Rs. 1,00,000/- per month including allowances."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Online Application Start",
+        "date": "2026-11-20"
+      },
+      {
+        "label": "Application End Date",
+        "date": "2026-12-11"
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "SIDBI",
+      "Grade A Officer",
+      "Assistant Manager",
+      "Graduate Jobs"
+    ],
+    "metaDescription": "SIDBI Grade A Officer Recruitment 2026 notification out. Check eligibility, age limit, salary details, and application deadline."
+  },
+  {
     "id": "ibps-csa-xv-result-2026",
     "slug": "ibps-csa-xv-result-2026",
     "title": "IBPS CSA XV Provisional Allotment Result 2026",
