@@ -1,5 +1,78 @@
 [
   {
+    "id": "sidbi-grade-a-recruitment-2026",
+    "slug": "sidbi-grade-a-recruitment-2026",
+    "title": "SIDBI Grade A Assistant Manager 2026",
+    "organization": "Small Industries Development Bank of India",
+    "shortOrg": "SIDBI",
+    "sector": "banking",
+    "subsector": "Development Financial Institutions",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)",
+      "Post Graduate (Any Stream)",
+      "B.E. / B.Tech",
+      "CA / CS / CMA",
+      "LLB"
+    ],
+    "ageMin": 21,
+    "ageMax": 28,
+    "salaryLabel": "Approx. ₹1,00,000 per month (Gross)",
+    "salaryMin": 44500,
+    "salaryMax": 90000,
+    "applicationStart": null,
+    "applicationEnd": "2026-12-11",
+    "examDate": null,
+    "officialUrl": "https://www.sidbi.in",
+    "notificationUrl": "",
+    "status": "closed",
+    "lastUpdated": "2026-12-22T15:27:57Z",
+    "summary": "SIDBI has released the notification for the recruitment of Grade A Assistant Manager Officers (General Stream). Candidates holding a Bachelor's or Master's degree in any discipline or professional credentials like CA/CS/LLB can apply online. The recruitment is conducted in coordination with IBPS.",
+    "highlights": [
+      "Recruitment for Assistant Manager (Grade A) General Stream Officers",
+      "Lucrative monthly pay package with comprehensive perks",
+      "Online registration processed via IBPS platform",
+      "Application deadline was 11 December 2026"
+    ],
+    "eligibility": "Candidates must possess a Bachelor's Degree in any discipline with requisite aggregate marks, or a Post Graduate degree / professional qualification such as CA, CS, CMA, or LLB from a recognized university or institute. Candidates must be aged between 21 and 28 years, with standard age relaxation applicable for SC, ST, OBC, and PwBD candidates as per Central Government norms.",
+    "howToApply": "1. Visit the official website at sidbi.in and navigate to the 'Careers' section.\n2. Click on the link for 'Application Link for SIDBI Grade A Officers 2026'.\n3. Register by entering basic contact details and generating a Registration ID and Password.\n4. Complete the detailed application form and upload scanned copies of photo, signature, and documents.\n5. Pay the online application fee and submit the final form before taking a printout.",
+    "selectionProcess": [
+      "Online Objective & Descriptive Test",
+      "Group Discussion (GD)",
+      "Personal Interview",
+      "Document Verification & Medical Examination"
+    ],
+    "faqs": [
+      {
+        "question": "What is the age limit for SIDBI Grade A Officer Recruitment 2026?",
+        "answer": "The age limit for general category candidates is between 21 and 28 years, with age relaxations applicable for reserved categories."
+      },
+      {
+        "question": "Is prior work experience required for SIDBI Grade A General Stream?",
+        "answer": "No prior work experience is mandatory for Assistant Manager Grade A (General Stream) positions."
+      },
+      {
+        "question": "What is the selection procedure for SIDBI Grade A 2026?",
+        "answer": "The selection process consists of an Online Written Examination (Objective + Descriptive), followed by a Group Discussion and Personal Interview."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Online Application End Date",
+        "date": "2026-12-11"
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "SIDBI",
+      "IBPS",
+      "Grade A Officer",
+      "Assistant Manager"
+    ],
+    "metaDescription": "SIDBI Grade A Notification 2026 for Assistant Manager posts. Check eligibility, age limit, selection process, and application details."
+  },
+  {
     "id": "sidbi-grade-a-notification-2026",
     "slug": "sidbi-grade-a-notification-2026",
     "title": "SIDBI Grade A Officer Recruitment 2026",
