@@ -1,5 +1,73 @@
 [
   {
+    "id": "ibps-clerk-crp-csa-xvi-vacancy-2026",
+    "slug": "ibps-clerk-crp-csa-xvi-vacancy-2026",
+    "title": "IBPS Clerk (CRP CSA XVI) Recruitment 2026",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Public Sector Banks",
+    "state": null,
+    "totalVacancies": 14353,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 20,
+    "ageMax": 28,
+    "salaryLabel": "Rs. 19,900 - Rs. 47,920 (Pay Scale)",
+    "salaryMin": 19900,
+    "salaryMax": 47920,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "https://www.ibps.in",
+    "status": "active",
+    "lastUpdated": "2026-12-24T07:38:32Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) has revised and increased the total vacancies for CRP Clerk / Customer Service Associate (CSA XVI) 2026 to 14,353 posts. Graduates seeking a career in public sector banks can check the state-wise and bank-wise revised vacancy breakdown on the official website.",
+    "highlights": [
+      "Total vacancies increased to 14,353 across participating Public Sector Banks.",
+      "State-wise and bank-wise revised vacancy distribution list released by IBPS.",
+      "Educational Qualification: Graduation in any discipline from a recognized University.",
+      "Age Limit: 20 to 28 years (upper age relaxation applicable for reserved categories)."
+    ],
+    "eligibility": "Candidates must hold a Bachelor's degree (Graduation) in any discipline from a University recognized by the Govt. of India or any equivalent qualification recognized as such by the Central Government. Operating and working knowledge in computer systems is mandatory (certificate/diploma/degree in computer operations/language or studied computer/IT as a subject in High School/College). Proficiency in the official language of the State/UT for which vacancies are applied is preferred/required. The age limit is 20 to 28 years, with relaxation applicable for SC/ST/OBC/PwD/Ex-Servicemen as per government norms.",
+    "howToApply": "1. Visit the official IBPS portal at www.ibps.in.\n2. Navigate to the CRP Clerical section.\n3. Click on the notification link for CRP CSA XVI / Clerk recruitment and vacancy updates.\n4. Log in using your registration number and password.\n5. View the state-wise vacancy updates and complete any required application steps as instructed.",
+    "selectionProcess": [
+      "Preliminary Examination (Online Objective)",
+      "Main Examination (Online Objective)",
+      "Document Verification & Local Language Test"
+    ],
+    "faqs": [
+      {
+        "question": "How many total vacancies are announced for IBPS Clerk (CRP CSA XVI)?",
+        "answer": "The total number of vacancies for IBPS Clerk (CRP CSA XVI) 2026 has been increased to 14,353 across various participating public sector banks."
+      },
+      {
+        "question": "What is the educational qualification required for IBPS Clerk?",
+        "answer": "Candidates must possess a Bachelor's degree in any stream from a recognized university and have computer operation knowledge."
+      },
+      {
+        "question": "What is the age limit for IBPS Clerk 2026 recruitment?",
+        "answer": "The standard age limit for general category candidates is 20 to 28 years, with age relaxations provided for SC, ST, OBC, and PwD candidates."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Revised Vacancy Release Date",
+        "date": "2026-12-24"
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "IBPS",
+      "IBPS Clerk",
+      "Graduate Jobs",
+      "Bank Vacancy"
+    ],
+    "metaDescription": "IBPS Clerk (CRP CSA XVI) 2026 vacancies increased to 14,353. Check state-wise vacancy breakdown, eligibility, age limit, and latest IBPS notification details."
+  },
+  {
     "id": "sbi-risk-specialist-recruitment-2026",
     "slug": "sbi-risk-specialist-recruitment-2026",
     "title": "SBI Risk Specialist Recruitment 2026",
