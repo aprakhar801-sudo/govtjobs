@@ -1,5 +1,73 @@
 [
   {
+    "id": "ibps-clerk-vacancy-increased-14353-2026",
+    "slug": "ibps-clerk-vacancy-increased-14353-2026",
+    "title": "IBPS Clerk Recruitment 2026 (Vacancies Revised to 14,353)",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": null,
+    "state": null,
+    "totalVacancies": 14353,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 20,
+    "ageMax": 28,
+    "salaryLabel": "Rs. 19,900 - Rs. 47,920 (Pay Scale)",
+    "salaryMin": 19900,
+    "salaryMax": 47920,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-28T18:05:11Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) has revised the total vacancies for IBPS Clerk recruitment to 14,353 posts across participating banks. Interested and eligible candidates can review the revised state-wise and bank-wise vacancy distribution on the official IBPS portal.",
+    "highlights": [
+      "Total vacancies increased to 14,353 across participating public sector banks",
+      "Educational Qualification: Bachelor's Degree in any discipline",
+      "Age Limit: 20 to 28 years (Age relaxations applicable for reserved categories)",
+      "Selection Process: Online Preliminary and Main Examinations"
+    ],
+    "eligibility": "Candidates must possess a Graduation degree in any discipline from a recognized University or equivalent qualification recognized by the Central Government. Proficiency in computer operation/working knowledge of computer systems is mandatory. Candidates must also be proficient in the official language of the State/UT for which they apply. Age limit is 20 to 28 years with applicable relaxations for SC/ST/OBC/PwD/Ex-Servicemen categories as per government guidelines.",
+    "howToApply": "1. Visit the official website of IBPS at https://www.ibps.in.\n2. Navigate to the 'CRP Clerical' tab on the homepage.\n3. Click on the recruitment link for Common Recruitment Process for Clerical Cadre.\n4. Complete the registration form and upload required documents (photograph, signature, thumb impression).\n5. Pay the application fee online and download the submitted application form for future reference.",
+    "selectionProcess": [
+      "Preliminary Examination",
+      "Main Examination",
+      "Local Language Proficiency Test & Document Verification"
+    ],
+    "faqs": [
+      {
+        "question": "What is the revised vacancy count for IBPS Clerk 2026?",
+        "answer": "The total vacancies for IBPS Clerk have been updated to 14,353 posts across participating public sector banks."
+      },
+      {
+        "question": "Is there an interview stage for IBPS Clerk?",
+        "answer": "No, there is no interview conducted for clerical cadre recruitment in public sector banks. Selection is based purely on Main examination scores."
+      },
+      {
+        "question": "What is the age limit for general category candidates?",
+        "answer": "The minimum age limit is 20 years and the maximum age limit is 28 years for general/UR candidates."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Vacancy Revision Update Released",
+        "date": "2026-12-28"
+      }
+    ],
+    "tags": [
+      "Banking",
+      "IBPS",
+      "Clerk",
+      "Graduation Jobs",
+      "Bank Vacancy"
+    ],
+    "metaDescription": "IBPS Clerk 2026 total vacancies increased to 14,353. Check revised bank-wise and state-wise vacancy updates, eligibility, and selection details at IBPS."
+  },
+  {
     "id": "ibps-clerk-crp-csa-xvi-vacancies-2026",
     "slug": "ibps-clerk-crp-csa-xvi-vacancies-2026",
     "title": "IBPS Clerk (CRP CSA XVI) Recruitment 2026",
