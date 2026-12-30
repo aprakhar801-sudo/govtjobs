@@ -1,5 +1,73 @@
 [
   {
+    "id": "ibps-clerk-csa-vacancy-2026",
+    "slug": "ibps-clerk-csa-vacancy-2026",
+    "title": "IBPS Clerk / CSA Vacancy 2027-28",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Public Sector Banks",
+    "state": null,
+    "totalVacancies": 23477,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 20,
+    "ageMax": 28,
+    "salaryLabel": "Rs. 19,900 - Rs. 47,920 per month (Scale I)",
+    "salaryMin": 19900,
+    "salaryMax": 47920,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-30T20:24:00Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) has updated the total indent vacancies for Customer Support Associate (Clerk) positions to 23,477 across participating public sector banks. Graduates seeking a career in public sector banking can check state-wise vacancy distributions and updates on the official website.",
+    "highlights": [
+      "Indent revised up to 23,477 Customer Support Associate (CSA / Clerk) vacancies",
+      "Open to graduates in any discipline from a recognized university",
+      "Age limit: 20 to 28 years with standard government category relaxations",
+      "Selection via Online Preliminary and Main Examinations followed by Document Verification"
+    ],
+    "eligibility": "Candidates must hold a Bachelor's degree (Graduation) in any discipline from a recognized University or an equivalent qualification recognized by the Central Government. The candidate must be between 20 and 28 years of age. Standard age relaxations apply: 5 years for SC/ST, 3 years for OBC, and 10 years for PwBD candidates. Proficiency in the official language of the State/UT for which vacancies are applied is required.",
+    "howToApply": "1. Visit the official IBPS portal at https://www.ibps.in.\n2. Click on the CRP Clerks / CSA section on the homepage.\n3. Click on 'New Registration' and enter basic contact details to generate Registration ID & Password.\n4. Fill in the detailed online application form including educational qualifications and bank preferences.\n5. Upload scanned documents (photo, signature, left thumb impression, handwritten declaration).\n6. Pay the online application fee and submit the form.",
+    "selectionProcess": [
+      "Preliminary Examination (Objective)",
+      "Main Examination (Objective)",
+      "Local Language Proficiency Test & Document Verification"
+    ],
+    "faqs": [
+      {
+        "question": "What is the revised number of IBPS Clerk / CSA vacancies?",
+        "answer": "The revised indent for IBPS Clerk (Customer Support Associate) posts stands at 23,477 vacancies across participating banks."
+      },
+      {
+        "question": "What is the age limit for IBPS Clerk recruitment?",
+        "answer": "The minimum age is 20 years and the maximum age is 28 years, with age relaxations applicable for SC, ST, OBC, and PwBD candidates."
+      },
+      {
+        "question": "What qualification is required for IBPS Customer Support Associate?",
+        "answer": "Candidates must possess a Bachelor's degree in any stream from a recognized university."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Vacancy Indent Revised",
+        "date": "2026-12-30"
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "IBPS",
+      "Clerk Recruitment",
+      "Graduate Jobs",
+      "CSA Vacancy"
+    ],
+    "metaDescription": "IBPS Clerk Vacancy 2027-28 revised to 23,477 Customer Support Associate posts. Check state-wise vacancy breakdown, eligibility, and application details."
+  },
+  {
     "id": "ibps-bank-clerk-csa-vacancy-2027",
     "slug": "ibps-bank-clerk-csa-vacancy-2027",
     "title": "IBPS Clerk / CSA Recruitment 2027-28",
