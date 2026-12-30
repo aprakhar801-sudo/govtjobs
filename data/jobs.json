@@ -1,5 +1,73 @@
 [
   {
+    "id": "ibps-bank-clerk-csa-vacancy-2027",
+    "slug": "ibps-bank-clerk-csa-vacancy-2027",
+    "title": "IBPS Clerk / CSA Recruitment 2027-28",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Public Sector Banks",
+    "state": null,
+    "totalVacancies": 23477,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 20,
+    "ageMax": 28,
+    "salaryLabel": "₹19,900 - ₹47,920 per month (approx)",
+    "salaryMin": 19900,
+    "salaryMax": 47920,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2026-12-30T15:29:47Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) has revised the vacancy indent for Bank Clerk / Customer Service Associate (CSA) posts to 23,477 for the 2027-28 recruitment cycle across participating public sector banks. Graduates seeking a career in the banking sector can apply online at ibps.in.",
+    "highlights": [
+      "Indent revised up to 23,477 Customer Service Associate (Clerk) posts",
+      "Open to graduates in any discipline from a recognized university",
+      "Postings across various participating Public Sector Banks in India",
+      "Selection involves Online Preliminary and Main Examinations"
+    ],
+    "eligibility": "Candidates must hold a Bachelor's degree (Graduation) in any discipline from a recognized University or equivalent qualification recognized by the Central Government. The age limit is 20 to 28 years, with standard age relaxations applicable for SC/ST/OBC/PwBD/Ex-Servicemen categories. Candidates should also possess proficiency in the official language of the State/UT applied for.",
+    "howToApply": "1. Visit the official IBPS portal at www.ibps.in.\n2. Click on the link for 'CRP Clerks / CSA Recruitment 2027-28'.\n3. Click on 'New Registration' and submit your basic contact details.\n4. Log in using the generated Registration Number and Password to complete the application form.\n5. Upload your scanned photograph, signature, left thumb impression, and hand-written declaration.\n6. Pay the prescribed application fee online and download the final submitted application form for future reference.",
+    "selectionProcess": [
+      "Preliminary Online Examination",
+      "Main Online Examination",
+      "Document Verification & Local Language Proficiency Test"
+    ],
+    "faqs": [
+      {
+        "question": "How many total vacancies are announced for IBPS Clerk 2027-28?",
+        "answer": "The revised indent for IBPS Clerk / CSA recruitment stands at 23,477 vacancies across participating banks."
+      },
+      {
+        "question": "What is the qualification required for IBPS Bank Clerk?",
+        "answer": "A candidate must hold a valid Graduation degree in any stream from a recognized university."
+      },
+      {
+        "question": "What is the age limit to apply for IBPS CSA/Clerk?",
+        "answer": "The minimum age is 20 years and the maximum age limit is 28 years, with age relaxations for reserved categories as per government norms."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Vacancy Indent Released",
+        "date": "2026-12-30"
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "IBPS",
+      "Clerk Recruitment",
+      "Graduate Jobs",
+      "Bank Vacancy"
+    ],
+    "metaDescription": "IBPS Clerk 2027-28 revised indent announced with 23,477 CSA vacancies. Check state-wise bank clerk vacancies, eligibility, salary, and apply online at ibps.in."
+  },
+  {
     "id": "bgssl-recruitment-2313-posts-2026",
     "slug": "bgssl-recruitment-2313-posts-2026",
     "title": "BGSSL Recruitment 2026: Apply Online for 2,313 Executive & Manager Posts",
