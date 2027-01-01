@@ -1,5 +1,148 @@
 [
   {
+    "id": "ibps-executive-secretary-chief-hindi-officer-2027",
+    "slug": "ibps-executive-secretary-chief-hindi-officer-2027",
+    "title": "IBPS Executive Secretary & Chief Hindi Officer Recruitment 2027",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": null,
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)",
+      "Post Graduate (Hindi/English)",
+      "Diploma in Secretarial Practice"
+    ],
+    "ageMin": 21,
+    "ageMax": 55,
+    "salaryLabel": "As per IBPS rules",
+    "salaryMin": null,
+    "salaryMax": null,
+    "applicationStart": "2027-01-01",
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2027-01-01T20:59:05Z",
+    "summary": "Institute of Banking Personnel Selection (IBPS) has released a recruitment notification for Executive Secretary and Chief Hindi Officer posts. Eligible and experienced candidates can submit their online applications through the official website ibps.in.",
+    "highlights": [
+      "Recruitment for Executive Secretary & Chief Hindi Officer posts",
+      "Application mode: Online via official IBPS website",
+      "Selection via Shortlisting and Personal Interview",
+      "Attractive salary package with IBPS benefits"
+    ],
+    "eligibility": "For Chief Hindi Officer: Master's Degree in Hindi with English as a subject at the degree level (or vice versa) with relevant executive experience in translation or official language implementation. For Executive Secretary: Graduation with secretarial training/diploma and relevant administrative experience. Candidates must satisfy the age criteria and experience guidelines specified by IBPS.",
+    "howToApply": "1. Visit the official website of IBPS at https://www.ibps.in.\n2. Go to the Careers/Recruitment section and find the link for Executive Secretary & Chief Hindi Officer application.\n3. Complete the online registration form to obtain your registration number and password.\n4. Fill in qualification, experience, and personal details carefully.\n5. Upload necessary scanned documents, pay the application fee (if applicable), and submit the form.",
+    "selectionProcess": [
+      "Shortlisting of Applications",
+      "Personal Interview / Interaction",
+      "Document Verification"
+    ],
+    "faqs": [
+      {
+        "question": "What posts are available under IBPS Recruitment 2027?",
+        "answer": "The recruitment notification has been released for Executive Secretary and Chief Hindi Officer posts."
+      },
+      {
+        "question": "How do I apply for IBPS Executive Secretary and Chief Hindi Officer posts?",
+        "answer": "Eligible candidates can apply online directly through the official website www.ibps.in."
+      },
+      {
+        "question": "What is the selection method for these IBPS posts?",
+        "answer": "Candidates are shortlisted based on their qualifications and experience, followed by a personal interview."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Released",
+        "date": "2027-01-01"
+      },
+      {
+        "label": "Application Start Date",
+        "date": "2027-01-01"
+      }
+    ],
+    "tags": [
+      "IBPS",
+      "Banking Jobs",
+      "Executive Secretary",
+      "Chief Hindi Officer",
+      "Post Graduate Jobs"
+    ],
+    "metaDescription": "IBPS Recruitment 2027: Apply online for Executive Secretary & Chief Hindi Officer posts. Check eligibility, application process, and key details at ibps.in."
+  },
+  {
+    "id": "ibps-rrb-officers-scale-1-2026",
+    "slug": "ibps-rrb-officers-scale-1-2026",
+    "title": "IBPS RRB Officer Scale-I 2026",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Regional Rural Banks",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 18,
+    "ageMax": 30,
+    "salaryLabel": "Rs. 36,000 - Rs. 63,840",
+    "salaryMin": 36000,
+    "salaryMax": 63840,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2027-01-01T21:07:25Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) has released the Prelims Admit Card for CRP RRBs 15th Officers Scale-I (Assistant Manager) recruitment. Candidates who registered for the exam can now download their call letter PDF from the official website ibps.in. Check your exam center, reporting time, and guidelines on your hall ticket.",
+    "highlights": [
+      "IBPS CRP RRBs XV Officer Scale-I Prelims Admit Card released",
+      "Recruitment for Assistant Manager posts in participating Regional Rural Banks",
+      "Download call letter using Registration Number and Password/DOB",
+      "Selection process includes Prelims, Mains, and Personal Interview"
+    ],
+    "eligibility": "Candidates must hold a Bachelor's Degree in any discipline from a recognized University. Preference is given to degrees in Agriculture, Forestry, IT, Management, Law, Economics, or Accountancy. Proficiency in the local language of the participating RRB is desirable. The age limit is between 18 to 30 years, with standard relaxation for SC/ST/OBC/PwD candidates.",
+    "howToApply": "1. Visit the official IBPS portal at www.ibps.in.\n2. Click on the 'CRP RRBs' link on the homepage.\n3. Open 'Common Recruitment Process - Regional Rural Banks Phase XV'.\n4. Click on 'Download Online Preliminary Exam Call Letter for Officer Scale-I'.\n5. Enter your Registration No / Roll No and Password / Date of Birth, solve the captcha, and click Login to download your call letter.",
+    "selectionProcess": [
+      "Preliminary Examination (Objective Test)",
+      "Main Examination (Objective Test)",
+      "Personal Interview"
+    ],
+    "faqs": [
+      {
+        "question": "How can I download the IBPS RRB Officer Scale-I Admit Card?",
+        "answer": "Visit www.ibps.in, go to the CRP RRBs section, click the download call letter link for Officer Scale-I, and log in with your registration details."
+      },
+      {
+        "question": "What documents are required at the IBPS RRB exam center?",
+        "answer": "You must bring a printed copy of your admit card, a original valid photo ID (Aadhaar, PAN, Passport, etc.), a photocopy of the photo ID, and recent passport-size photographs."
+      },
+      {
+        "question": "Is there negative marking in the IBPS RRB Prelims Exam?",
+        "answer": "Yes, a penalty of 0.25 (1/4th) of the marks assigned to that question will be deducted for every incorrect answer."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Admit Card Available",
+        "date": "2026-08-01"
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "IBPS",
+      "IBPS RRB",
+      "Officer Scale I",
+      "Graduate Jobs",
+      "Admit Card"
+    ],
+    "metaDescription": "IBPS RRB Officer Scale-I Admit Card 2026 OUT. Download CRP RRBs XV Officers Scale-1 Prelims Call Letter PDF at ibps.in. Check exam date & call letter details."
+  },
+  {
     "id": "oicl-ao-recruitment-2026",
     "slug": "oicl-ao-recruitment-2026",
     "title": "OICL AO Recruitment 2026",
