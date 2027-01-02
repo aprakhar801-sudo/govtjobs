@@ -1,5 +1,78 @@
 [
   {
+    "id": "ibps-deputy-manager-recruitment-2027",
+    "slug": "ibps-deputy-manager-recruitment-2027",
+    "title": "IBPS Deputy Manager Recruitment 2027",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": null,
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)",
+      "Post Graduate (Preferred)"
+    ],
+    "ageMin": 21,
+    "ageMax": 35,
+    "salaryLabel": "Rs. 50,000 - Rs. 90,000 per month (approx)",
+    "salaryMin": 50000,
+    "salaryMax": 90000,
+    "applicationStart": "2027-01-02",
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2027-01-02T14:46:02Z",
+    "summary": "Institute of Banking Personnel Selection (IBPS) has released the notification for Deputy Manager recruitment 2027. Eligible graduates and postgraduates seeking officer-level positions in the banking sector can submit their applications online through the official website. Selection will involve a competitive assessment process including written examination and interview.",
+    "highlights": [
+      "Deputy Manager vacancy announced by IBPS.",
+      "Minimum qualification: Graduation in any discipline.",
+      "Online application facility hosted on official IBPS portal.",
+      "Selection based on Online Exam and Personal Interview."
+    ],
+    "eligibility": "Candidates must possess a Bachelor's degree from a recognized university or institute. Relevant work experience in financial institutions or banking may be required depending on the specific profile. The age limit is generally between 21 to 35 years. Standard age relaxations apply for SC, ST, OBC, and PwD candidates as per Government of India directives.",
+    "howToApply": "1. Go to the official IBPS portal at https://www.ibps.in.\n2. Locate and click on the 'Apply Online for Deputy Manager 2027' link.\n3. Register using valid email ID and mobile number to receive login credentials.\n4. Fill in the online form with requisite personal, academic, and professional details.\n5. Upload scanned documents including photograph, signature, and thumb impression.\n6. Pay the online application fee and submit the completed form.",
+    "selectionProcess": [
+      "Online Written Examination",
+      "Personal Interview",
+      "Document Verification"
+    ],
+    "faqs": [
+      {
+        "question": "What is the educational qualification for IBPS Deputy Manager?",
+        "answer": "Candidates must have a Graduation degree in any stream from a recognized university."
+      },
+      {
+        "question": "What is the age limit for IBPS Deputy Manager Recruitment 2027?",
+        "answer": "The age limit is typically 21 to 35 years, with age relaxation applicable for reserved categories."
+      },
+      {
+        "question": "How can I apply for IBPS Deputy Manager posts?",
+        "answer": "Interested candidates can apply online directly on the official IBPS website (ibps.in) during the active application window."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Released",
+        "date": "2027-01-02"
+      },
+      {
+        "label": "Application Start",
+        "date": "2027-01-02"
+      }
+    ],
+    "tags": [
+      "IBPS",
+      "Banking Jobs",
+      "Deputy Manager",
+      "Graduate Jobs",
+      "Recruitment 2027"
+    ],
+    "metaDescription": "IBPS Deputy Manager Recruitment 2027 notification released. Check eligibility, age limit, selection process, and apply online at ibps.in."
+  },
+  {
     "id": "ibps-rrb-po-clerk-2026-date-extended",
     "slug": "ibps-rrb-po-clerk-2026-date-extended",
     "title": "IBPS RRB PO & Clerk 2026 Date Extended",
