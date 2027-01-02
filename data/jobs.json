@@ -1,5 +1,79 @@
 [
   {
+    "id": "ibps-rrb-po-clerk-2026-date-extended",
+    "slug": "ibps-rrb-po-clerk-2026-date-extended",
+    "title": "IBPS RRB PO & Clerk 2026 Date Extended",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": "Regional Rural Banks",
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Graduate (Any Stream)"
+    ],
+    "ageMin": 18,
+    "ageMax": 30,
+    "salaryLabel": "Rs. 19,900 - Rs. 54,000 per month",
+    "salaryMin": 19900,
+    "salaryMax": 54000,
+    "applicationStart": null,
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2027-01-02T08:08:47Z",
+    "summary": "The Institute of Banking Personnel Selection (IBPS) has extended the last date to apply online for IBPS RRB PO (Officer Scale I) and Clerk (Office Assistant) 2026. Eligible candidates who missed the earlier deadline now have an extended window to submit their applications online at ibps.in.",
+    "highlights": [
+      "IBPS RRB 2026 online application closing date has been officially extended.",
+      "Applies to Officer Scale I (PO) and Office Assistant (Clerk) positions across Regional Rural Banks.",
+      "Open to Graduates in any stream from a recognized university.",
+      "Selection involves Preliminary Examination, Mains Examination, and Interview (for PO)."
+    ],
+    "eligibility": "Candidates must possess a Bachelor's degree in any discipline from a recognized University or equivalent. Knowledge of the local language of the participating Regional Rural Bank (RRB) is desirable. Age limit for Office Assistant (Clerk) is 18 to 28 years, and for Officer Scale I (PO) is 18 to 30 years. Age relaxations apply for reserved categories (SC/ST/OBC/PwBD/Ex-Servicemen) as per Government rules.",
+    "howToApply": "1. Visit the official IBPS portal at www.ibps.in.\n2. Click on the link for 'CRP RRBs' and select the recruitment for Officers or Office Assistants.\n3. Complete new registration by filling in basic details and generating a Registration No. and Password.\n4. Upload scanned photograph, signature, left thumb impression, and handwritten declaration.\n5. Fill out the application form, pay the online application fee, and submit. Download a copy for future reference.",
+    "selectionProcess": [
+      "Preliminary Examination",
+      "Main Examination",
+      "Interview (for Officer Scale I only)",
+      "Document Verification & Provisional Allotment"
+    ],
+    "faqs": [
+      {
+        "question": "Has the IBPS RRB PO and Clerk 2026 last date been extended?",
+        "answer": "Yes, IBPS has extended the online application closing date. Candidates are advised to check the official notification on ibps.in for the revised final date."
+      },
+      {
+        "question": "Can final year students apply for IBPS RRB PO and Clerk?",
+        "answer": "Candidates must possess the passing degree certificate/mark sheet on or before the eligibility cutoff date specified in the official notification."
+      },
+      {
+        "question": "Is there an interview for the IBPS RRB Clerk post?",
+        "answer": "No, there is no interview round for the IBPS RRB Office Assistant (Clerk) post. Selection is based purely on Main examination performance."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Issued",
+        "date": null
+      },
+      {
+        "label": "Revised Application End Date",
+        "date": null
+      }
+    ],
+    "tags": [
+      "Banking Jobs",
+      "IBPS",
+      "IBPS RRB",
+      "PO Recruitment",
+      "Clerk Recruitment",
+      "Graduate Jobs"
+    ],
+    "metaDescription": "IBPS RRB PO & Clerk 2026 apply online date extended. Check revised deadline, eligibility, and complete online application process at ibps.in."
+  },
+  {
     "id": "ibps-executive-secretary-chief-hindi-officer-2027",
     "slug": "ibps-executive-secretary-chief-hindi-officer-2027",
     "title": "IBPS Executive Secretary & Chief Hindi Officer Recruitment 2027",
