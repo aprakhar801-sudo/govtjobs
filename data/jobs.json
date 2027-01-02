@@ -1,5 +1,78 @@
 [
   {
+    "id": "ibps-professor-recruitment-2027",
+    "slug": "ibps-professor-recruitment-2027",
+    "title": "IBPS Professor Recruitment 2027",
+    "organization": "Institute of Banking Personnel Selection",
+    "shortOrg": "IBPS",
+    "sector": "banking",
+    "subsector": null,
+    "state": null,
+    "totalVacancies": 0,
+    "qualifications": [
+      "Ph.D.",
+      "Post Graduate"
+    ],
+    "ageMin": 35,
+    "ageMax": 61,
+    "salaryLabel": "₹1,50,000 - ₹2,20,000 per month (approx.)",
+    "salaryMin": 150000,
+    "salaryMax": 220000,
+    "applicationStart": "2027-01-02",
+    "applicationEnd": null,
+    "examDate": null,
+    "officialUrl": "https://www.ibps.in",
+    "notificationUrl": "",
+    "status": "active",
+    "lastUpdated": "2027-01-02T19:01:59Z",
+    "summary": "Institute of Banking Personnel Selection (IBPS) has released a recruitment notification for Professor and academic posts for 2027. Ph.D. holders with relevant teaching and research experience in management, testing, or statistics can apply online. Interested candidates should review the eligibility conditions and complete their registration before the closing date.",
+    "highlights": [
+      "Notification released for IBPS Professor & Academic Faculty posts",
+      "Requires Ph.D. degree in relevant discipline with teaching/research experience",
+      "Competitive pay scale along with standard IBPS allowances",
+      "Online application process hosted at ibps.in"
+    ],
+    "eligibility": "Candidates must hold a Ph.D. degree in a relevant field (such as Industrial Psychology, Educational Measurement, Management, Information Technology, or Statistics) with a minimum specified years of post-qualification teaching, research, or administrative experience. Upper age limits apply up to 61 years for senior academic positions, with standard category relaxations as per government rules.",
+    "howToApply": "1. Visit the official IBPS portal at https://www.ibps.in.\n2. Click on the notification link for IBPS Academic Cadre / Professor Recruitment 2027.\n3. Complete the online registration process with your basic details.\n4. Upload required documents, academic certificates, experience certificates, photo, and signature.\n5. Pay the online application fee and submit your final application.",
+    "selectionProcess": [
+      "Shortlisting of Applications",
+      "Presentation / Group Discussion",
+      "Personal Interview"
+    ],
+    "faqs": [
+      {
+        "question": "What is the educational qualification required for IBPS Professor posts?",
+        "answer": "Candidates must have a Ph.D. in a relevant discipline along with mandatory teaching or research experience as specified by IBPS."
+      },
+      {
+        "question": "How can I apply for IBPS Professor Recruitment 2027?",
+        "answer": "You can apply online by visiting the official website www.ibps.in and filling out the application form under the relevant recruitment link."
+      },
+      {
+        "question": "What is the selection process for IBPS Professor recruitment?",
+        "answer": "The selection process generally consists of shortlisting eligible candidates based on qualifications/experience followed by a Presentation and Personal Interview."
+      }
+    ],
+    "importantDates": [
+      {
+        "label": "Notification Date",
+        "date": "2027-01-02"
+      },
+      {
+        "label": "Online Application Start",
+        "date": "2027-01-02"
+      }
+    ],
+    "tags": [
+      "IBPS",
+      "Banking Jobs",
+      "Professor Recruitment",
+      "Ph.D Jobs",
+      "Faculty Jobs"
+    ],
+    "metaDescription": "IBPS Professor Recruitment 2027 notification out. Check eligibility criteria, age limit, salary scale, and apply online at ibps.in."
+  },
+  {
     "id": "ibps-deputy-manager-recruitment-2027",
     "slug": "ibps-deputy-manager-recruitment-2027",
     "title": "IBPS Deputy Manager Recruitment 2027",
